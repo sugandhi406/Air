@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Air Quality Forecast</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <div class="clouds"></div>
+
+  <header class="navbar">
+    <h1>🌍 Air Quality Dashboard</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="dashboard.html" class="active">Dashboard</a>
+      <a href="community.html">Community</a>
+    </nav>
+    <button id="authBtn">Sign Out</button>
+  </header>
+
+  <main class="dashboard-container">
+    <!-- Map Section -->
+    <section class="map-section">
+      <h2>Live Air Quality Map</h2>
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d224345.84838504388!2d77.0688978!3d28.527582!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d04ceee5ccadb%3A0x5a4a1b5a1ab2f6c!2sDelhi!5e0!3m2!1sen!2sin!4v1692628471500!5m2!1sen!2sin"
+        allowfullscreen
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+      ></iframe>
+      <a
+        href="https://maps.google.com?q=Delhi"
+        class="map-link"
+        target="_blank"
+      >
+        🔎 View Larger Map
+      </a>
+    </section>
+
+    <!-- AQI Chart Section -->
+    <section class="chart-section">
+      <h2>Today's AQI Forecast</h2>
+      <canvas id="aqiChart"></canvas>
+    </section>
+
+    <!-- Info Panel -->
+    <section class="info-panel">
+      <h3>City Air Quality Overview</h3>
+      <ul id="cityList"></ul>
+    </section>
+  </main>
+
+  <footer>© 2025 Air Quality Forecast | Clean Air, Healthy Lives 🌿</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>
+

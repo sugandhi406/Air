@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Air Quality Forecast</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <!-- Background -->
+  <div class="clouds"></div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <h1>🌤️ Air Quality Forecast</h1>
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="community.html">Community</a>
+    </nav>
+    <button id="authBtn">Sign In</button>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Track. Predict. Breathe Clean. 🌱</h2>
+      <p>Get live AQI data, pollution forecasts, and community insights — all in one platform.</p>
+      <a href="dashboard.html" class="cta-btn">Explore Dashboard</a>
+    </div>
+  </section>
+
+  <!-- AQI Checker -->
+  <section class="aqi-section">
+    <h3>Check Air Quality in Your City</h3>
+    <div class="aqi-checker">
+      <input type="text" id="cityInput" placeholder="Enter city name..." />
+      <button id="checkBtn">Check AQI</button>
+    </div>
+    <div id="aqiResult" class="aqi-result"></div>
+  </section>
+
+  <!-- Info Cards -->
+  <section class="info-cards">
+    <div class="card">
+      <img src="https://cdn-icons-png.flaticon.com/512/728/728093.png" alt="">
+      <h4>Real-time AQI</h4>
+      <p>Live air quality updates powered by reliable environmental data APIs.</p>
+    </div>
+    <div class="card">
+      <img src="https://cdn-icons-png.flaticon.com/512/1163/1163624.png" alt="">
+      <h4>Forecast Insights</h4>
+      <p>Predictive air pollution trends to plan your day better.</p>
+    </div>
+    <div class="card">
+      <img src="https://cdn-icons-png.flaticon.com/512/3068/3068333.png" alt="">
+      <h4>Community Driven</h4>
+      <p>Join citizens contributing updates to make cities cleaner.</p>
+    </div>
+  </section>
+
+  <!-- Auth Modal -->
+  <div id="authModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <div class="tabs">
+        <button class="tab active" id="loginTab">Login</button>
+        <button class="tab" id="signupTab">Sign Up</button>
+      </div>
+
+      <div id="loginForm" class="form active">
+        <input type="email" id="loginEmail" placeholder="Email" required />
+        <input type="password" id="loginPassword" placeholder="Password" required />
+        <button class="submitBtn">Login</button>
+      </div>
+
+      <div id="signupForm" class="form">
+        <input type="text" id="signupName" placeholder="Full Name" required />
+        <input type="email" id="signupEmail" placeholder="Email" required />
+        <input type="password" id="signupPassword" placeholder="Password" required />
+        <button class="submitBtn">Create Account</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Air Quality Forecast | Designed for Sustainability 🌎
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>

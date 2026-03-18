@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Community | Air Quality Forecast</title>
+  <link rel="stylesheet" href="community.css">
+</head>
+<body>
+  <div class="clouds"></div>
+
+  <header class="navbar">
+    <h1>👥 Community Hub</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="community.html" class="active">Community</a>
+    </nav>
+    <button id="authBtn">Sign Out</button>
+  </header>
+
+  <main class="community-container">
+    <section class="profile-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" class="profile-avatar">
+      <div>
+        <h2 id="userName">Gauri Sharma</h2>
+        <p>Environmental Enthusiast 🌱</p>
+      </div>
+    </section>
+
+    <section class="create-post">
+      <textarea id="postInput" placeholder="Share your thoughts or updates..."></textarea>
+      <button id="postBtn">Post</button>
+    </section>
+
+    <section class="posts-section" id="postsContainer"></section>
+
+    <section class="leaderboard">
+      <h3>🏆 Top Contributors</h3>
+      <ul id="leaderboardList"></ul>
+    </section>
+  </main>
+
+  <footer>© 2025 Air Quality Forecast | Together for Clean Air 💨</footer>
+
+  <script src="community.js"></script>
+</body>
+</html>
+

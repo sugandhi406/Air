@@ -1,0 +1,276 @@
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  /* Animated Cloud Background */
+  .clouds {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(#4e88a2, #ffffff);
+    overflow: hidden;
+    z-index: -1;
+  }
+  .clouds::before,
+  .clouds::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    width: 300%;
+    height: 100%;
+    background: url("https://pngimg.com/uploads/cloud/cloud_PNG16.png") repeat-x;
+    background-size: contain;
+    opacity: 0.6;
+    animation: moveClouds 60s linear infinite;
+  }
+  @keyframes moveClouds {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  /* Navbar */
+  .navbar {
+    background: rgba(255, 255, 255, 0.85);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    backdrop-filter: blur(10px);
+  }
+  .navbar h1 {
+    font-size: 24px;
+    color: #48617d;
+  }
+  .navbar nav a {
+    text-decoration: none;
+    color: #333;
+    margin: 0 15px;
+    font-weight: 500;
+    transition: color 0.3s;
+  }
+  .navbar nav a:hover,
+  .navbar nav a.active {
+    color: #007bff;
+  }
+  #authBtn {
+    background: linear-gradient(90deg, #007bff, #00c6ff);
+    border: none;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  
+  /* Hero Section */
+  .hero {
+    text-align: center;
+    padding: 120px 20px 80px;
+  }
+  .hero-content h2 {
+    font-size: 38px;
+    color: #007bff;
+    margin-bottom: 15px;
+  }
+  .hero-content p {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 25px;
+  }
+  .cta-btn {
+    text-decoration: none;
+    background: linear-gradient(90deg, #007bff, #00c6ff);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: transform 0.3s;
+  }
+  .cta-btn:hover {
+    transform: scale(1.05);
+  }
+  
+  /* AQI Checker */
+  .aqi-section {
+    text-align: center;
+    margin-top: 50px;
+  }
+  .aqi-checker {
+    margin-top: 15px;
+  }
+  #cityInput {
+    padding: 10px;
+    width: 250px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+  }
+  #checkBtn {
+    padding: 10px 20px;
+    margin-left: 10px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  #checkBtn:hover {
+    background: #005fcc;
+  }
+  .aqi-result {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #333;
+    font-weight: 500;
+  }
+  
+  /* Info Cards */
+  .info-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin: 60px 20px;
+  }
+  .card {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+    padding: 30px;
+    text-align: center;
+    width: 300px;
+    transition: transform 0.3s;
+  }
+  .card:hover {
+    transform: translateY(-5px);
+  }
+  .card img {
+    width: 60px;
+    margin-bottom: 15px;
+  }
+  .card h4 {
+    color: #007bff;
+    margin-bottom: 10px;
+  }
+  .card p {
+    color: #444;
+    font-size: 15px;
+  }
+  
+  /* Footer */
+  footer {
+    text-align: center;
+    background: rgba(255,255,255,0.85);
+    padding: 20px;
+    box-shadow: 0 -3px 8px rgba(0,0,0,0.1);
+    font-size: 14px;
+    color: #333;
+  }
+  
+  /* Cloud Background (fixed version) */
+.clouds {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(#aee1f9, #ffffff);
+    z-index: -1;
+    overflow: hidden;
+  }
+  .clouds::before {
+    content: "";
+    position: absolute;
+    width: 300%;
+    height: 100%;
+    background: url("https://pngimg.com/uploads/cloud/cloud_PNG16.png") repeat-x;
+    background-size: contain;
+    opacity: 0.5;
+    animation: moveClouds 60s linear infinite;
+  }
+  @keyframes moveClouds {
+    from { transform: translateX(0); }
+    to { transform: translateX(-100%); }
+  }
+  
+  /* Auth Modal Styles */
+  .modal {
+    display: none;
+    position: fixed;
+    z-index: 100;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    backdrop-filter: blur(10px);
+    background: rgba(0,0,0,0.5);
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .modal-content {
+    background: rgba(255,255,255,0.9);
+    padding: 30px;
+    border-radius: 12px;
+    width: 320px;
+    text-align: center;
+    position: relative;
+    animation: fadeIn 0.4s ease;
+  }
+  @keyframes fadeIn {
+    from { transform: scale(0.9); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+  }
+  .close {
+    position: absolute;
+    right: 10px;
+    top: 5px;
+    font-size: 20px;
+    cursor: pointer;
+  }
+  .tabs {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 15px;
+  }
+  .tab {
+    padding: 8px 16px;
+    border: none;
+    background: #eee;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  .tab.active {
+    background: linear-gradient(90deg, #007bff, #00c6ff);
+    color: white;
+  }
+  .form {
+    display: none;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .form.active {
+    display: flex;
+  }
+  .form input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+  }
+  .submitBtn {
+    background: linear-gradient(90deg, #007bff, #00c6ff);
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  
